@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Ethan-bennett-code
+/src/backend/database.py      @Ethan-bennett-code
+/src/backend/routers/auth.py  @Ethan-bennett-code
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Ethan-bennett-code
